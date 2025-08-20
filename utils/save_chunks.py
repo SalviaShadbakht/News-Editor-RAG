@@ -1,14 +1,5 @@
 #utils/save_chunks.py
 
-# import json
-# from retriever.loader import load_policy_docs, load_news_articles
-
-# def save_chunks_jsonl(chunks, path="data/processed/chunks.jsonl"):
-#     with open(path, "w", encoding="utf-8") as f:
-#         for chunk in chunks:
-#             f.write(json.dumps(chunk, ensure_ascii=False) + "\n")
-#     print(f"✅ Saved {len(chunks)} chunks to {path}")
-
 import json
 from langchain.schema import Document
 
